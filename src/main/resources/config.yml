@@ -1,0 +1,54 @@
+prices:
+  carrot:
+    buy: 64
+    sell-min: 28
+    sell-max: 55
+  potato:
+    buy: 64
+    sell-min: 28
+    sell-max: 55
+  wheat:
+    buy: 64
+    sell-min: 28
+    sell-max: 55
+  sugar:
+    buy: 64
+    sell-min: 18
+    sell-max: 32
+  bamboo:
+    buy: 32
+    sell-min: 8
+    sell-max: 23
+  pumpkin:
+    buy: 64
+    sell-min: 15
+    sell-max: 30
+  watermelon:
+    buy: 64
+    sell-min: 12
+    sell-max: 25
+  cocoa_beans:
+    buy: 64
+    sell-min: 60
+    sell-max: 120
+  cactus:
+    buy: 64
+    sell-min: 10
+    sell-max: 25
+  nether_wart:
+    buy: 64
+    sell-min: 60
+    sell-max: 120
+  sweet_berries:
+    buy: 32
+    sell-min: 30
+    sell-max: 60
+  chorus_fruit:
+    buy: 64
+    sell-min: 100
+    sell-max: 160
+
+
+factions:
+  free-claims: 10
+  claim-price: 2000

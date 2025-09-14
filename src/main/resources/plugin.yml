@@ -1,0 +1,35 @@
+name: ArgentEtMetiers
+main: org.example.ArgentEtMetiers
+version: 1.0
+api-version: 1.16
+author: Jules Le Destructeur De DARONNE
+
+commands:
+  bank:
+    description: Voir votre solde.
+  paid:
+    description: Donner de l'argent à un joueur.
+    usage: /paid <quantité> <joueur>
+  setjob:
+    description: Choisir un métier.
+    usage: /setjob <métier>
+  leavejob:
+    description: Quitter son métier.
+  skill:
+    description: Voir votre progression dans votre métier.
+  jobs:
+    description: Ouvrir le menu des métiers.
+  givemoney:
+    description: Se donner de l'argent (ADMIN uniquement).
+    usage: /give <quantité>
+    permission: argentetmetiers.give
+  spawnvendor:
+    description: Fait apparaître un marchand
+  f:
+    description: Commande factions (create, claim, sethome, home, invite, leave, info)
+    usage: /f <subcommand>
+
+permissions:
+  argentetmetiers.vendor.spawn:
+    description: Permission pour créer un marchand
+    default: op
